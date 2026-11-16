@@ -26,15 +26,17 @@ Seeking PhD positions starting 2027
 
 | Project | What it is |
 |---|---|
+| [**Stone by Stone**](https://github.com/Huhu32321/stone-by-stone) | Per-stone digital twin of a Dublin rubble-masonry wall from handheld photos — SfM, 3D Gaussian Splatting, multi-view stone segmentation, clickable three.js viewer |
+| [**AgentRig**](https://github.com/Huhu32321/agentrig) | LLM-agent pipeline from one concept image to a rigged, playable UE5 character; arm-anchored joint placement cuts joint error on stylised (chibi) bodies 2.5× (Blender · UE5.7 Python · VLM) |
 | [**StarRoll**](https://github.com/tcd-starroll-group/starroll) | Open-source AR stargazing & social app — live AR star map, photo star recognition, star-anchored blogs and chat (Vue 3 · Three.js · FastAPI) |
 | [Seasonal Trinity](https://youtu.be/Z1Uu8RD1W4I) | Immersive Trinity College scene across the seasons |
-| [UE5 Village](https://youtu.be/DS3AfUx8lFQ) | Unreal Engine 5 — Control Rig, Niagara, Chaos |
 | [MetaHuman Pipeline](https://youtu.be/vCOM_wbW9RM) | Digital-human creation & animation workflow |
 
 ### 🧰 Toolbox
 
 ![Unity](https://img.shields.io/badge/Unity-000?style=flat-square&logo=unity)
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000?style=flat-square&logo=threedotjs)
 ![Vue](https://img.shields.io/badge/Vue_3-35495E?style=flat-square&logo=vuedotjs)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)

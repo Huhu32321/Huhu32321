@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yuhui Cao 曹宇辉 👋
+# Hi, I'm Yuhui Cao 👋
 
 **XR · 3D Gaussian Splatting · Conversational AI & LLM agents**
 
